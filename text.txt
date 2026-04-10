@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MV Roofing Co. | Roofing Los Angeles & Riverside</title>
+<meta name="description" content="MV Roofing Co. - 30+ years family roofing experts. Serving Los Angeles & Riverside. Free inspections & AI roof estimates.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css">
+<style>
+body{background:#0e0e0f;color:#fff}
+nav{background:#111}
+.hero{text-align:center;padding:4rem 1rem}
+.hero img{max-width:160px}
+.section{background:#151517;padding:2rem;border-radius:12px;margin-top:2rem}
+.gallery img{border-radius:10px}
+.callbar{position:fixed;bottom:0;width:100%;background:#000;padding:0.6rem;text-align:center}
+</style>
+</head>
+<body>
+
+<nav class="container-fluid">
+<ul><li><strong>MV ROOFING.co</strong></li></ul>
+<ul>
+<li><a href="#services">Services</a></li>
+<li><a href="#estimate">Estimate</a></li>
+<li><a href="#contact" role="button">Contact</a></li>
+</ul>
+</nav>
+
+<main class="container">
+<div class="grid">
+<section class="hero">
+<hgroup>
+<h2>Strong Roofs. Honest Work.</h2>
+<h3>Techos Fuertes. Trabajo Honesto.</h3>
+</hgroup>
+<p>30+ years serving Los Angeles & Riverside County. Family owned roofing company built on trust and hard work.<br>
+Más de 30 años sirviendo Los Ángeles y Riverside. Negocio familiar basado en confianza y calidad.</p>
+
+<a href="https://mvroofingco.info" role="button">Get Estimate / Obtener Estimado</a>
+</section>
+
+<section id="services" class="section">
+<h3>Services / Servicios</h3>
+<p>Roof Installation • Repair • Replacement • Leak Detection • Inspections<br>
+Instalación • Reparación • Reemplazo • Detección de fugas • Inspecciones</p>
+</section>
+
+<section id="estimate" class="section">
+<h3>AI Roof Estimate / Estimado Inteligente</h3>
+<p>Use satellite technology to measure your roof instantly.<br>
+Obtén un estimado usando tecnología satelital.</p>
+<a href="https://mvroofingco.info" role="button">Start Now</a>
+</section>
+
+<section class="section gallery">
+<h3>Our Work / Nuestro Trabajo</h3>
+<div class="grid">
+<img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c">
+<img src="https://images.unsplash.com/photo-1597000000000-roof-example">
+</div>
+</section>
+
+<section class="section">
+<h3>Why Choose Us / Por Qué Nosotros</h3>
+<p>✔ 30+ Years Experience<br>✔ Family Owned<br>✔ Honest Pricing<br>✔ Quality Work<br>
+✔ Más de 30 años<br>✔ Negocio familiar<br>✔ Precios justos<br>✔ Trabajo de calidad</p>
+</section>
+
+<section class="section">
+<h3>Service Areas / Áreas de Servicio</h3>
+<p>Los Angeles County • Riverside County • Surrounding Areas</p>
+</section>
+
+</section>
+</div>
+</main>
+
+<section id="contact">
+<div class="container">
+<article>
+<hgroup>
+<h2>Free Quote / Cotización Gratis</h2>
+<h3>Call or submit your info</h3>
+</hgroup>
+
+<form action="https://formspree.io/f/mayvlqzb" method="POST">
+<input type="text" name="name" placeholder="Name / Nombre" required>
+<input type="email" name="email" placeholder="Email" required>
+<button type="submit">Submit</button>
+</form>
+
+<p><strong>Victor:</strong> <a href="tel:19519348958">(951) 934-8958</a><br>
+<strong>Manuel:</strong> <a href="tel:13238673353">(323) 867-3353</a></p>
+</article>
+</div>
+</section>
+
+<footer class="container">
+<small>MV Roofing Co. • Licensed & Insured</small>
+</footer>
+
+<div class="callbar">
+<a href="tel:19519348958" role="button">Call Victor</a>
+<a href="tel:13238673353" role="button">Call Manuel</a>
+</div>
+
+</body>
+</html>
